@@ -4,6 +4,8 @@ import json
 import clang.cindex
 from typing import List
 
+import utils.transport
+import utils.session
 clang.cindex.Config.set_library_file('/usr/lib/llvm-16/lib/libclang-16.so.1')
 
 def has_annotation(node, annotation):
